@@ -1,0 +1,10 @@
+[Unit]
+Description=GSCOLER GPU bracket temperature display (USB 5131:2007)
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/bin/gpulcd.py --display-mode 2
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

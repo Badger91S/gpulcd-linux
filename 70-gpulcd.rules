@@ -1,0 +1,2 @@
+# Let the logged-in user write to the GSCOLER / HT digital temperature display
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="5131", ATTRS{idProduct}=="2007", TAG+="uaccess"
